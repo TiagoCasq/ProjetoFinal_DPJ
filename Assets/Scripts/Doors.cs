@@ -27,11 +27,13 @@ public class Doors : MonoBehaviour, Interaction, DoorInterface
     private bool Open = false;
     private bool Animating = false;
     private InteractUI InteractionManager;
+    private WorldAudioHandler AudioManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
         InteractionManager = InteractUI.InteractionManager;
+        AudioManager = WorldAudioHandler.WorldAudio;
     }
 
     IEnumerator DoorAnim()
@@ -39,7 +41,7 @@ public class Doors : MonoBehaviour, Interaction, DoorInterface
         if (!Open)
         {
             Object_Text = "Close Door";
-            PlaySound(OpenSFX);
+            AudioManager.PlaySound(OpenSFX, gameObject.transform, SFXPlayer);
 
         }
         float AngleIncremental = (Rushed) ? OpenAngle / RushedAnimDuration : OpenAngle /AnimDuration;
@@ -62,7 +64,7 @@ public class Doors : MonoBehaviour, Interaction, DoorInterface
         if (Open)
         {
             Object_Text = "Open Door";
-            PlaySound(CloseSFX);
+            AudioManager.PlaySound(CloseSFX, gameObject.transform, SFXPlayer);
         }
         Open = !Open;
         Animating = false;
@@ -82,7 +84,7 @@ public class Doors : MonoBehaviour, Interaction, DoorInterface
         {
             if (!Animating)
             {
-                PlaySound(Slam);
+                AudioManager.PlaySound(Slam, gameObject.transform, SFXPlayer);
                 Animating = true;
                 tag = "Untagged";
                 Rushed = true;
@@ -119,7 +121,8 @@ public class Doors : MonoBehaviour, Interaction, DoorInterface
                 {
                     InteractionManager.Warn("This door is locked.");
                 }
-                SFXPlayer.PlayOneShot(LockedSFX);
+                AudioManager.PlaySound(LockedSFX, gameObject.transform, SFXPlayer);
+                
                 return;
             }
         }
@@ -133,17 +136,6 @@ public class Doors : MonoBehaviour, Interaction, DoorInterface
         }
 
         return;
-    }
-
-    private void PlaySound(AudioClip Clip)
-    {
-
-        AudioSource localSource = Instantiate(SFXPlayer);
-        localSource.transform.position = gameObject.transform.position;
-
-        localSource.PlayOneShot(Clip);
-
-        Destroy(localSource.gameObject, Clip.length);
     }
 
     public string GetText()
