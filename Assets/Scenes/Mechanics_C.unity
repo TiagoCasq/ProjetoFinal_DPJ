@@ -371,6 +371,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clue (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5010242551572539980, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: DestroyOnUse
       value: 1
@@ -2862,7 +2866,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!54 &1021841370
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2979,7 +2983,7 @@ Transform:
   m_GameObject: {fileID: 1021841369}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.49305, y: 1.055, z: -23.722}
+  m_LocalPosition: {x: -2.97, y: 1.055, z: -30.84}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3278,6 +3282,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LockedDoor
       objectReference: {fileID: 0}
+    - target: {fileID: 142862112457497719, guid: e55dba2e624c9f549ab3f299646cb462, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1390261848180316643, guid: e55dba2e624c9f549ab3f299646cb462, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.33
@@ -3397,6 +3405,10 @@ PrefabInstance:
     - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: m_Name
       value: Clue (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5010242551572539980, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: DestroyOnUse
@@ -3662,7 +3674,7 @@ Transform:
   m_GameObject: {fileID: 1302031415}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.6, y: 0, z: -6.69}
+  m_LocalPosition: {x: 4.6, y: 0, z: -6.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4248,6 +4260,10 @@ PrefabInstance:
     - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: m_Name
       value: Clue (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6833390291254639471, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5071,6 +5087,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clue (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5010242551572539980, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: DestroyOnUse
       value: 1
@@ -5349,7 +5369,7 @@ Transform:
   m_GameObject: {fileID: 1798745506}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1, y: 0, z: -7.64}
+  m_LocalPosition: {x: -2.16, y: 0, z: -6.65}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6164,6 +6184,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clue (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6833390291254639471, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.53
@@ -6380,6 +6404,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BurnMarks
       objectReference: {fileID: 0}
+    - target: {fileID: 8877001286787564903, guid: 1e8c32c7fc53f854ca8ce00f66ed3185, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6546,6 +6574,10 @@ PrefabInstance:
     - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: m_Name
       value: Clue
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802960883054164, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5010242551572539980, guid: fdc504da59e242042aed347a42af1fcd, type: 3}
       propertyPath: DestroyOnUse
@@ -6851,6 +6883,10 @@ PrefabInstance:
     - target: {fileID: 4983436512155058608, guid: e906d0142098e7045aadd3b9c5dc4f83, type: 3}
       propertyPath: m_Name
       value: WaterPuddle
+      objectReference: {fileID: 0}
+    - target: {fileID: 4983436512155058608, guid: e906d0142098e7045aadd3b9c5dc4f83, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6590009399141994310, guid: e906d0142098e7045aadd3b9c5dc4f83, type: 3}
       propertyPath: m_LocalPosition.x

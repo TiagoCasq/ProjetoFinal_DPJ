@@ -1,4 +1,6 @@
 using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.SocialPlatforms;
@@ -33,8 +35,11 @@ public class EnemyControler : MonoBehaviour
     private float _waitTimer;
     private bool _isWaiting;
     private float _timeSinceLostPlayer;
+    private int randomPoint = 0;
 
     private GhostEventHandler GEHandler;
+
+    private List<int> ToScount = new();
 
     private void Awake()
     {
@@ -43,6 +48,7 @@ public class EnemyControler : MonoBehaviour
     }
     private void Start()
     {
+        RefreshPool();
         GotoTheNextPoint();
         GEHandler = GhostEventHandler.Instance;
     }
@@ -70,6 +76,7 @@ public class EnemyControler : MonoBehaviour
                     if (_timeSinceLostPlayer >= losePlayerTimer)
                     {
                         _state = EnemyState.Patrolling;
+                        RefreshPool();
                         GoToClosestPoint();
                     }
                 }
@@ -119,13 +126,31 @@ public class EnemyControler : MonoBehaviour
         GotoTheNextPoint();
         _isWaiting = false;
     }
+
+    private void RefreshPool()
+    {
+        ToScount.Clear();
+
+        for(int i = 1; i <= routePoints.Count(); i++)
+        {
+            ToScount.Add(i);
+        }
+    }
+
     private void GotoTheNextPoint()
     {
 
         if (routePoints.Length == 0) return;
 
+        if (ToScount.Count <= 0) RefreshPool();
+
+        randomPoint = ToScount[Random.Range(0, ToScount.Count - 1)];
+
+        ToScount.Remove(randomPoint);
+
         _agent.SetDestination(routePoints[_currentPatrolIndex].position);
-        _currentPatrolIndex = (_currentPatrolIndex + 1) % routePoints.Length;
+        _currentPatrolIndex = (_currentPatrolIndex + randomPoint) % routePoints.Length;
+        
     }
 
     private void FollowPlayer()
@@ -135,6 +160,7 @@ public class EnemyControler : MonoBehaviour
 
     private bool CanSeePlayer()
     {
+        
         return IsFacingPlayer() && HasClearPathToPlayer();
     }
 

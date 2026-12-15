@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\enemycontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemycontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\enemyhitbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyhitbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnemyHitbox.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyHitbox.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHitbox.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyHitbox.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyHitbox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:29:33.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyControler.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyControler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyControler.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyControler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyControler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwEEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:05:18.231Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -26,7 +26,7 @@ public class EnemyHitbox : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("hit");
+        
 
         GameObject Hit = other.gameObject;
 
