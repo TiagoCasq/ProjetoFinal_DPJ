@@ -27,7 +27,6 @@ public class MainInput : MonoBehaviour
     [SerializeField] private GameObject IngameCursor;
     [SerializeField] private Canvas InteractUI;
     [SerializeField] private Clues ClueSO;
-    [SerializeField] private Inventory InvSO;
     [SerializeField] private Clues BodyClueSO;
     [SerializeField] private GameObject[] Pages = new GameObject[6];
     [SerializeField] private int MaxPairs = 3;
@@ -69,10 +68,10 @@ public class MainInput : MonoBehaviour
     private int Current_Pair = 1;
 
     private List<string> ClueQueue = new List<string>();
-    private List<string> FoundAttributes = new();
     private bool WaitRunning = false;
     private bool PopUpDisplayed = false;
 
+    private WorldAudioHandler AudioManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
@@ -142,14 +141,16 @@ public class MainInput : MonoBehaviour
     }
     void Start()
     {
-        if (ClueSO != null)
+        AudioManager = WorldAudioHandler.WorldAudio;
+        if (ClueSO)
         {
             ClueSO.Clear();
-        }
+            //Dictionary<int, string[]> ClueDictionary = ClueSO.GetClues();
 
-        if(InvSO != null)
-        {
-            InvSO.ResetValues();
+            //foreach (var item in ClueDictionary)
+            //{
+            //    WriteClue(item.Value[0], item.Value[1], false);
+            //}
         }
     }
 
@@ -190,7 +191,8 @@ public class MainInput : MonoBehaviour
             InteractUI.enabled = false;
             if (!Book_Equipped)
             {
-                PlaySound(BookClosing);
+                
+                AudioManager.PlaySound(BookClosing, gameObject.transform, SFXPlayer);
                 InteractUI.enabled = true;
                 Cam.GetComponent<PlayerCameraControl>().enabled = true;
                 Cursor.lockState = CursorLockMode.Locked;
@@ -205,7 +207,8 @@ public class MainInput : MonoBehaviour
 
                 Busy = true;
 
-                PlaySound(BookOpening);
+                
+                AudioManager.PlaySound(BookOpening, gameObject.transform, SFXPlayer);
             }
 
         }
@@ -218,15 +221,15 @@ public class MainInput : MonoBehaviour
                 
                 if (Current_Pair < MaxPairs)
                 {
-                    PlaySound(PageTurning);
+                    AudioManager.PlaySound(PageTurning, gameObject.transform, SFXPlayer);
                     CyclePages(false);
 
                     Current_Pair++;
 
                     Busy = true;
 
-                    Right_Animator.SetTrigger("Flip");
-                    Left_Animator.SetTrigger("Flip");
+                    Right_Animator.SetTrigger("Flip_Right");
+                    Left_Animator.SetTrigger("Flip_Right");
 
                     CyclePages(true);
                 }
@@ -236,15 +239,15 @@ public class MainInput : MonoBehaviour
                 
                 if (Current_Pair > 1)
                 {
-                    PlaySound(PageTurning);
+                    AudioManager.PlaySound(PageTurning, gameObject.transform, SFXPlayer);
                     CyclePages(false);
 
                     Current_Pair--;
 
                     Busy = true;
 
-                    Right_Animator.SetTrigger("Flip_Right");
-                    Left_Animator.SetTrigger("Flip_Right");
+                    Right_Animator.SetTrigger("Flip");
+                    Left_Animator.SetTrigger("Flip");
 
                     CyclePages(true);
                 }
@@ -370,6 +373,7 @@ public class MainInput : MonoBehaviour
         {
             NewHolder.GetComponent<RectTransform>().SetParent(Pages[0].GetComponent<Transform>(), false);
         }
+            
 
         Current_Clues++;
 
