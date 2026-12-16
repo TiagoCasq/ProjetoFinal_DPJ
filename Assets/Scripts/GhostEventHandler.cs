@@ -31,6 +31,7 @@ public class GhostEventHandler : MonoBehaviour
 
     private GhostHandler GHInstance;
     private PlayerRadius PRadius;
+    private WorldAudioHandler AudioManager;
 
     private int Max_Events = 4;
     private int SinceHaunt = 0;
@@ -226,6 +227,7 @@ public class GhostEventHandler : MonoBehaviour
     {
         GHInstance = GhostHandler.Instance;
         PRadius = PlayerRadius.Instance;
+        AudioManager = WorldAudioHandler.WorldAudio;
         HasAttachment = GHInstance.GetAttachment();
     }
 }
