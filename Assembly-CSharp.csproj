@@ -98,9 +98,11 @@
     <Compile Include="Assets\Scripts\ValvePuzzle.cs" />
     <Compile Include="Assets\Scripts\GhostSO.cs" />
     <Compile Include="Assets\Scripts\PipeRepairPuzzle.cs" />
+    <Compile Include="Assets\Scripts\FuelbarBehavior.cs" />
     <Compile Include="Assets\Scripts\Inventory.cs" />
     <Compile Include="Assets\Scripts\GameOverScreen.cs" />
     <Compile Include="Assets\Scripts\PlayerRadius.cs" />
+    <Compile Include="Assets\Scripts\GeneratorInteract.cs" />
     <Compile Include="Assets\Scripts\Doors.cs" />
     <Compile Include="Assets\Scripts\Double_Doors.cs" />
   </ItemGroup>

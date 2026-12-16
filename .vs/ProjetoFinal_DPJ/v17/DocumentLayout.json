@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\enemycontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemycontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\generatorinteract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\generatorinteract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\enemyhitbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyhitbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\fuelbarbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\fuelbarbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\collectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\playersurvivalsense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playersurvivalsense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +26,59 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EnemyHitbox.cs",
-              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyHitbox.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHitbox.cs",
-              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyHitbox.cs",
-              "RelativeToolTip": "Assets\\Scripts\\EnemyHitbox.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "GeneratorInteract.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GeneratorInteract.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GeneratorInteract.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GeneratorInteract.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GeneratorInteract.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:29:33.962Z",
+              "WhenOpened": "2026-12-16T11:12:04.381Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EnemyControler.cs",
-              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyControler.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyControler.cs",
-              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\EnemyControler.cs",
-              "RelativeToolTip": "Assets\\Scripts\\EnemyControler.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAcwEEAAAAyAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "PlayerSurvivalSense.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwB8AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:05:18.231Z",
+              "WhenOpened": "2026-12-16T11:35:09.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FuelbarBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\FuelbarBehavior.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FuelbarBehavior.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\FuelbarBehavior.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FuelbarBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:32:12.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Collectible.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Collectible.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Collectible.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Collectible.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Collectible.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:12:39.837Z",
               "EditorCaption": ""
             }
           ]
