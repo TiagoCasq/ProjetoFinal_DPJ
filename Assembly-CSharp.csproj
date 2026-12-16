@@ -106,6 +106,7 @@
     <Compile Include="Assets\Scripts\GhostSO.cs" />
     <Compile Include="Assets\Scripts\PipeRepairPuzzle.cs" />
     <Compile Include="Assets\Scripts\Inventory.cs" />
+    <Compile Include="Assets\Scripts\ExorcismCircle.cs" />
     <Compile Include="Assets\Scripts\GameOverScreen.cs" />
     <Compile Include="Assets\Scripts\PlayerRadius.cs" />
     <Compile Include="Assets\Scripts\Doors.cs" />

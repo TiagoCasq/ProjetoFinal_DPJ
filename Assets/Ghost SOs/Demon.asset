@@ -17,3 +17,6 @@ MonoBehaviour:
   - Scorch
   - Symbols
   - Aggressive
+  ExorcismItems:
+  - Crucifix
+  - Rosary

@@ -50,6 +50,11 @@ public class GhostSelectionBehaviour : MonoBehaviour
         GhostSelectionUI.AddOptions(PossibleGhosts);
     }
 
+    public string GetSelectedGhost()
+    {
+        return GhostSelectionUI.options[GhostSelectionUI.value].text;
+    }
+
     public void ConfirmGhost()
     {
         string ghost = GHInstance.GetGhost();
