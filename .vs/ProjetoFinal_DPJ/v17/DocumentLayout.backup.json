@@ -3,28 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026154553\\documents\\github\\projetofinal_dpj\\assets\\scripts\\exorcism.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exorcism.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026154553\\documents\\github\\projetofinal_dpj\\assets\\scripts\\mediumtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mediumtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\ghosthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ghosthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\ghosteventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ghosteventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\worldaudiohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\worldaudiohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\maininput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maininput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026154553\\documents\\github\\projetofinal_dpj\\assets\\scripts\\interactible scripts\\exorcismcircle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interactible scripts\\exorcismcircle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,83 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MediumTable.cs",
-              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\MediumTable.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MediumTable.cs",
-              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\MediumTable.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MediumTable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:27:55.353Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Exorcism.cs",
-              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Exorcism.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Exorcism.cs",
-              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Exorcism.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Exorcism.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Title": "ExorcismCircle.cs",
+              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Interactible Scripts\\ExorcismCircle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interactible Scripts\\ExorcismCircle.cs",
+              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Interactible Scripts\\ExorcismCircle.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interactible Scripts\\ExorcismCircle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:15:04.274Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GhostHandler.cs",
-              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GhostHandler.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GhostHandler.cs",
-              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GhostHandler.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GhostHandler.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAQwG4AAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:32:38.127Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainInput.cs",
-              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\MainInput.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MainInput.cs",
-              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\MainInput.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MainInput.cs",
-              "ViewState": "AgIAAE0BAAAAAAAAAAAiwAwBAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:59:30.352Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "WorldAudioHandler.cs",
-              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\WorldAudioHandler.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\WorldAudioHandler.cs",
-              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\WorldAudioHandler.cs",
-              "RelativeToolTip": "Assets\\Scripts\\WorldAudioHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:41:07.59Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GhostEventHandler.cs",
-              "DocumentMoniker": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GhostEventHandler.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GhostEventHandler.cs",
-              "ToolTip": "C:\\Users\\2026154553\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GhostEventHandler.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GhostEventHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:40:08.863Z",
+              "WhenOpened": "2026-12-18T11:07:05.247Z",
               "EditorCaption": ""
             }
           ]

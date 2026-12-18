@@ -10,6 +10,7 @@ using Unity.VisualScripting;
 public class GhostHandler : MonoBehaviour
 {
     private Dictionary<string, string[]> GhostTypes = new();
+    private Dictionary<string, string[]> GhostExorcismItems = new();
 
     [Header("Ghost Types")]
     [SerializeField] private List<string> GhostNames;
@@ -116,6 +117,11 @@ public class GhostHandler : MonoBehaviour
         return GhostTypes[Current_Ghost];
     }
 
+    public string[] GetExorcismItems()
+    {
+        return GhostExorcismItems[Current_Ghost];
+    }
+
     public string[] GetSpecificAtrributes(string ChosenGhost)
     {
         return GhostTypes[ChosenGhost];
@@ -172,6 +178,7 @@ public class GhostHandler : MonoBehaviour
             //Debug.Log(GhostAttributes[NameIndex]);
             //Debug.Log(GhostTypes);
             GhostTypes[item] = GhostAttributes[NameIndex].GetAttributes();
+            GhostExorcismItems[item] = GhostAttributes[NameIndex].GetExorcismItems();
             NameIndex++;
         }
 
