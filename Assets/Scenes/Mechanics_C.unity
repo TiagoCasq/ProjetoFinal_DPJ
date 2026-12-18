@@ -4686,7 +4686,6 @@ GameObject:
   - component: {fileID: 1528813094}
   - component: {fileID: 1528813093}
   - component: {fileID: 1528813092}
-  - component: {fileID: 1528813096}
   m_Layer: 5
   m_Name: FuelBar
   m_TagString: Untagged
@@ -4780,21 +4779,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!114 &1528813096
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1528813091}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2f580109e29222d43a7e2ca6fdec8edb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FuelbarBehavior
-  FuelBar: {fileID: 2010309824}
-  BarFillSpeed: 0.1
-  BarDrainSpeed: 0.001
 --- !u!1001 &1555824028
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6866,7 +6850,7 @@ GameObject:
   - component: {fileID: 2038676626}
   - component: {fileID: 2038676625}
   - component: {fileID: 2038676624}
-  - component: {fileID: 2038676623}
+  - component: {fileID: 2038676628}
   m_Layer: 6
   m_Name: Generator
   m_TagString: Interactible
@@ -6874,21 +6858,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2038676623
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2038676622}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5949309c8416e514bab7fc120614ee29, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GemeratorInteract
-  Hold_Duration: 2
-  Object_Text: Fix the generator
-  FuelBarUI: {fileID: 1528813094}
 --- !u!65 &2038676624
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6982,6 +6951,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2038676628
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2038676622}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b14f7514ac7f51041bc7bfcc039675dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GemeratorInteract
+  Hold_Duration: 2
+  Object_Text: Fix generator
+  FuelBarUI: {fileID: 1528813094}
+  PlayerDistance: 2
 --- !u!1 &2081180431
 GameObject:
   m_ObjectHideFlags: 0
@@ -7905,8 +7890,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4469013409884842796, guid: e03805ff77130d744acc21a82564609f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9014020802891335311}
   m_SourcePrefab: {fileID: 100100000, guid: e03805ff77130d744acc21a82564609f, type: 3}
+--- !u!1 &9014020802891335310 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4469013409884842796, guid: e03805ff77130d744acc21a82564609f, type: 3}
+  m_PrefabInstance: {fileID: 9014020802891335309}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9014020802891335311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9014020802891335310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f580109e29222d43a7e2ca6fdec8edb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FuelbarBehavior
+  FuelBar: {fileID: 2010309824}
+  FuelBarUI: {fileID: 1528813094}
+  BarFillSpeed: 0.1
+  BarDrainSpeed: 0.001
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

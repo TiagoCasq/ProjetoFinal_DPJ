@@ -73,6 +73,7 @@
     <Compile Include="Assets\Scripts\PipePuzzle.cs" />
     <Compile Include="Assets\Scripts\Clues.cs" />
     <Compile Include="Assets\Scripts\Collectible.cs" />
+    <Compile Include="Assets\Scripts\GeneratorInteract1.cs" />
     <Compile Include="Assets\Scripts\SettingsUIBehaviour.cs" />
     <Compile Include="Assets\Scripts\PlayerCameraControl.cs" />
     <Compile Include="Assets\Scripts\ClueSpawner.cs" />
@@ -102,7 +103,6 @@
     <Compile Include="Assets\Scripts\Inventory.cs" />
     <Compile Include="Assets\Scripts\GameOverScreen.cs" />
     <Compile Include="Assets\Scripts\PlayerRadius.cs" />
-    <Compile Include="Assets\Scripts\GeneratorInteract.cs" />
     <Compile Include="Assets\Scripts\Doors.cs" />
     <Compile Include="Assets\Scripts\Double_Doors.cs" />
   </ItemGroup>

@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\generatorinteract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\generatorinteract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\generatorinteract1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\generatorinteract1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\fuelbarbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\fuelbarbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\fuelbarbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\playerinteract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerinteract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\gameoverscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameoverscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\playersurvivalsense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playersurvivalsense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\assets\\scripts\\collectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|c:\\users\\2026133801\\documents\\github\\projetofinal_dpj\\assets\\scripts\\playersurvivalsense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC82D0F8-22CA-B109-3D96-634F44CAFC04}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playersurvivalsense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,28 +39,15 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GeneratorInteract.cs",
-              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GeneratorInteract.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GeneratorInteract.cs",
-              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GeneratorInteract.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GeneratorInteract.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAAAAAAAAAAAAA==",
+              "Title": "GeneratorInteract1.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GeneratorInteract1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GeneratorInteract1.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GeneratorInteract1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GeneratorInteract1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:12:04.381Z",
+              "WhenOpened": "2026-12-18T11:18:48.829Z",
               "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PlayerSurvivalSense.cs",
-              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerSurvivalSense.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerSurvivalSense.cs",
-              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerSurvivalSense.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PlayerSurvivalSense.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAQwB8AAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:35:09.297Z",
               "EditorCaption": ""
             },
             {
@@ -63,14 +58,53 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\FuelbarBehavior.cs",
               "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\FuelbarBehavior.cs",
               "RelativeToolTip": "Assets\\Scripts\\FuelbarBehavior.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:32:12.432Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameOverScreen.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GameOverScreen.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameOverScreen.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\GameOverScreen.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameOverScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T11:19:21.794Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "PlayerInteract.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerInteract.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerInteract.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerInteract.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerInteract.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T11:05:21.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerSurvivalSense.cs",
+              "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "ToolTip": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerSurvivalSense.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T11:35:09.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Collectible.cs",
               "DocumentMoniker": "C:\\Users\\2026133801\\Documents\\GitHub\\ProjetoFinal_DPJ\\Assets\\Scripts\\Collectible.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Collectible.cs",
@@ -78,8 +112,7 @@
               "RelativeToolTip": "Assets\\Scripts\\Collectible.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T11:12:39.837Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T11:12:39.837Z"
             }
           ]
         }
